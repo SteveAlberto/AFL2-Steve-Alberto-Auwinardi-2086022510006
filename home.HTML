@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eLearn Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="d-flex" id="wrapper">
+        
+        <div class="bg-white collapse collapse-horizontal d-lg-block" id="sidebar-wrapper">
+            <div class="sidebar-heading fs-4 fw-bold py-4 px-4 mb-2">eLearn</div>
+            <div class="list-group list-group-flush rounded-0">
+                <a href="home.html" class="list-group-item list-group-item-action active d-flex align-items-center rounded-0 border-0">
+                    <i class="bi bi-house-door-fill me-3"></i> Home
+                </a>
+                <a href="kreditpoint.HTML" class="list-group-item list-group-item-action d-flex align-items-center rounded-0 border-0">
+                    <i class="bi bi-star-fill me-3"></i> Kredit Point
+                </a>
+                <a href="#" class="list-group-item list-group-item-action d-flex align-items-center rounded-0 border-0">
+                    <i class="bi bi-calendar-event-fill me-3"></i> Event
+                </a>
+                <a href="#" class="list-group-item list-group-item-action d-flex align-items-center rounded-0 border-0">
+                    <i class="bi bi-gear-fill me-3"></i> Pengaturan
+                </a>
+                <a href="#" class="list-group-item list-group-item-action d-flex align-items-center rounded-0 border-0 mt-2">
+                    <i class="bi bi-box-arrow-right me-3"></i> logout
+                </a>
+            </div>
+        </div>
+
+        <div id="page-content-wrapper" class="w-100 bg-main-light">
+            
+            <nav class="navbar navbar-expand-lg navbar-light bg-transparent py-3 px-4">
+                <div class="d-flex w-100 align-items-center">
+                    
+                    <button class="btn btn-secondary d-lg-none me-3 shadow-none px-2 py-1" type="button" data-bs-toggle="collapse" data-bs-target="#sidebar-wrapper">
+                        <i class="bi bi-list fs-4 text-white"></i>
+                    </button>
+
+                    <div class="flex-grow-1 me-4 position-relative">
+                        <input type="text" class="form-control border-0 py-2 px-3 text-muted fw-medium rounded-2 search-bar" placeholder="Search">
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <i class="bi bi-bell-fill text-secondary fs-5 icon-hover"></i>
+                        <i class="bi bi-person-circle text-secondary fs-4 icon-hover"></i>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container-fluid px-4 pb-4 mt-2">
+                <h4 class="fw-bold mb-3 text-dark">Dashboard Home</h4>
+
+                <div class="card border-0 custom-shadow rounded-3 mb-3">
+                    <div class="card-body p-4">
+                        <h6 class="card-title fw-bold text-dark-emphasis mb-3">Semesters : 1/14</h6>
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="bg-gray-box p-3 rounded-2 h-100 d-flex flex-column justify-content-between">
+                                    <span class="text-muted small fw-semibold">Completed GPA</span>
+                                    <h2 class="text-end fw-bold mb-0 mt-4 text-dark-emphasis">0.00</h2>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="bg-gray-box p-3 rounded-2 h-100 d-flex flex-column justify-content-between">
+                                    <span class="text-muted small fw-semibold">Credit Points</span>
+                                    <h2 class="text-end fw-bold mb-0 mt-4 text-dark-emphasis">0/100</h2>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="bg-gray-box p-3 rounded-2 h-100 d-flex flex-column justify-content-between">
+                                    <span class="text-muted small fw-semibold">Unpaid Bills</span>
+                                    <h2 class="text-end fw-bold mb-0 mt-4 text-dark-emphasis">Rp 0</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-3 mb-3">
+                    <div class="col-md-4">
+                        <div class="card border-0 custom-shadow rounded-3 h-100 status-card">
+                            <div class="card-body d-flex justify-content-between align-items-center p-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-exclamation-triangle-fill text-danger me-2"></i>
+                                    <span class="fw-semibold text-secondary small">Library Loan <span class="text-danger">Overdue</span></span>
+                                </div>
+                                <i class="bi bi-chevron-right text-muted small"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 custom-shadow rounded-3 h-100 status-card">
+                            <div class="card-body d-flex justify-content-between align-items-center p-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-check-square-fill text-success fs-5 me-2"></i>
+                                    <span class="fw-semibold text-secondary small">Survey Needs Completed</span>
+                                </div>
+                                <i class="bi bi-chevron-right text-muted small"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 custom-shadow rounded-3 h-100 status-card">
+                            <div class="card-body d-flex justify-content-between align-items-center p-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-wallet-fill text-warning fs-5 me-2"></i>
+                                    <span class="fw-semibold text-secondary small">Unpaid Bills : Rp 0</span>
+                                </div>
+                                <i class="bi bi-chevron-right text-muted small"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-3 mb-3">
+                    <div class="col-md-7">
+                        <div class="card border-0 custom-shadow rounded-3 h-100">
+                            <div class="card-header bg-white border-bottom py-3 px-4">
+                                <h6 class="mb-0 fw-bold text-secondary">Shortcut</h6>
+                            </div>
+                            <div class="card-body p-4 d-flex gap-3 align-items-center">
+                                <button class="btn btn-primary-custom px-4 py-2 d-flex align-items-center gap-2 rounded-2 fw-semibold">
+                                    <i class="bi bi-plus-lg small"></i> Ajukan KP
+                                </button>
+                                <button class="btn btn-light-custom px-4 py-2 border-0 rounded-2 fw-semibold text-secondary">
+                                    Status Pengajuan
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-5">
+                        <div class="card border-0 custom-shadow rounded-3 h-100 overflow-hidden">
+                            <div class="card-header bg-white border-bottom py-3 px-4">
+                                <h6 class="mb-0 fw-bold text-secondary">Deadline KP</h6>
+                            </div>
+                            <div class="list-group list-group-flush">
+                                <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center bg-yellow-list py-3 px-4 text-dark-emphasis small fw-medium border-0 border-bottom border-white">
+                                    Upcoming : 5 Hari Lagi
+                                    <i class="bi bi-chevron-right text-muted small"></i>
+                                </a>
+                                <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center bg-yellow-list py-3 px-4 text-dark-emphasis small fw-medium border-0">
+                                    Proposal : 10 Februari 2026
+                                    <i class="bi bi-chevron-right text-muted small"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-0 custom-shadow rounded-3">
+                    <div class="card-header bg-white border-bottom py-3 px-4">
+                        <h6 class="mb-0 fw-bold text-secondary">News & Events</h6>
+                    </div>
+                    <div class="card-body p-4">
+                        <p class="text-secondary small fw-medium mb-0">Belum ada pengumuman terbaru.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
